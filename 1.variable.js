@@ -27,7 +27,7 @@ console.log(a); //10
 
 a = 30; //? re-assignment
 
-console.log(a); // 30
+// console.log(a); // 30
 
 a = "string";
 console.log(a);

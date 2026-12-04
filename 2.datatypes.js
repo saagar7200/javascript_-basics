@@ -11,9 +11,9 @@ let b = 12.34;
 let d = "world 2 + 2";
 
 //? template literal -> ``
-let e = `hello world ${2 + 2}`;
-console.log(d);
-console.log(e);
+// let e = `hello world ${2 + 2}`;
+// console.log(d);
+// console.log(e);
 
 let userName = "John";
 
