@@ -87,6 +87,7 @@
 //? git remote -v  -> list remote url
 
 //? git push origin <branch_name>
+//? git pull origin <branch_name>
 
 //todo: merge conflict
 
