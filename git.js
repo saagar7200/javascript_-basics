@@ -89,9 +89,9 @@
 //? git push origin <branch_name>
 //? git pull origin <branch_name>
 
+//* pull request
 
 // git remote changes form github.
-
 
 //todo: merge conflict
 
