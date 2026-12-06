@@ -91,6 +91,15 @@
 
 //* pull request
 
+//* stash
+//? git stash -> add changes to stash
+//? git stash push -m "<message>"
+//? git stash list ->  show shaved stashes
+//? git stash apply -> apply most recent stash
+//? git stash pop -> apply & remove most recent stash
+//? git stash drop ->
+//? git stash clear ->
+
 // git remote changes form github.
 
 //todo: merge conflict

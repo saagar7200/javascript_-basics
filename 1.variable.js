@@ -55,12 +55,12 @@ const c = 30;
 
 // let c = 34; //! SyntaxError: Identifier 'c' has already been declared
 
-let d;
-d = 34;
-console.log(d);
-var e;
-e = 345;
-console.log(e);
+// let d;
+// d = 34;
+// console.log(d);
+// var e;
+// e = 345;
+// console.log(e);
 
 // const f; //! SyntaxError: Missing initializer in const declaration
 
