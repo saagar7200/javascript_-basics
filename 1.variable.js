@@ -47,9 +47,9 @@ console.log(b);
 //* const
 const c = 30;
 
-console.log(c);
+// console.log(c);
 
-c = 45;
+// c = 45;
 // c = 34; //! TypeError: Assignment to constant variable.
 // console.log(c); //
 
